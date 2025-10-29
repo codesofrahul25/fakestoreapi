@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="19" passed="19" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-10-29T11:06:15 IST" name="API Suite" finished-at="2025-10-29T11:06:32 IST" duration-ms="17096">
+    <groups>
+    </groups>
+    <test started-at="2025-10-29T11:06:15 IST" name="API Tests" finished-at="2025-10-29T11:06:32 IST" duration-ms="17096">
+      <class name="Tests.ProductDataDrivenTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:Tests.ProductDataDrivenTest@18ece7f4]" started-at="2025-10-29T11:06:26 IST" name="setup" finished-at="2025-10-29T11:06:26 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testProductDDT(java.util.Map)[pri:0, instance:Tests.ProductDataDrivenTest@18ece7f4]" started-at="2025-10-29T11:06:26 IST" name="testProductDDT" data-provider="jsonDataProvider" finished-at="2025-10-29T11:06:27 IST" duration-ms="554" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{title=Wireless Headphones, price=1999, category=Electronics, description=High-quality wireless headphones with noise cancellation., image=https://example.com/images/headphones.jpg}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testProductDDT -->
+        <test-method signature="testProductDDT(java.util.Map)[pri:0, instance:Tests.ProductDataDrivenTest@18ece7f4]" started-at="2025-10-29T11:06:27 IST" name="testProductDDT" data-provider="jsonDataProvider" finished-at="2025-10-29T11:06:27 IST" duration-ms="470" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{title=Running Shoes, price=2999, category=Footwear, description=Lightweight running shoes with breathable mesh and comfort cushioning., image=https://example.com/images/shoes.jpg}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testProductDDT -->
+        <test-method signature="testProductDDT(java.util.Map)[pri:0, instance:Tests.ProductDataDrivenTest@18ece7f4]" started-at="2025-10-29T11:06:27 IST" name="testProductDDT" data-provider="jsonDataProvider" finished-at="2025-10-29T11:06:28 IST" duration-ms="503" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{title=Smart Watch, price=4999, category=Electronics, description=Smartwatch with heart rate monitor, GPS, and waterproof design., image=https://example.com/images/smartwatch.jpg}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testProductDDT -->
+        <test-method signature="testProductDDT(java.util.Map)[pri:0, instance:Tests.ProductDataDrivenTest@18ece7f4]" started-at="2025-10-29T11:06:28 IST" name="testProductDDT" data-provider="jsonDataProvider" finished-at="2025-10-29T11:06:28 IST" duration-ms="504" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{title=Backpack, price=1499, category=Accessories, description=Durable backpack with multiple compartments for daily use., image=https://example.com/images/backpack.jpg}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testProductDDT -->
+        <test-method signature="testProductDDT(java.util.Map)[pri:0, instance:Tests.ProductDataDrivenTest@18ece7f4]" started-at="2025-10-29T11:06:28 IST" name="testProductDDT" data-provider="jsonDataProvider" finished-at="2025-10-29T11:06:29 IST" duration-ms="709" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{id=5, title=Sunglasses, price=799, category=Fashion, description=Stylish UV-protected sunglasses for outdoor activities., image=https://example.com/images/sunglasses.jpg}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testProductDDT -->
+        <test-method signature="testProductDDT(java.util.Map)[pri:0, instance:Tests.ProductDataDrivenTest@18ece7f4]" started-at="2025-10-29T11:06:29 IST" name="testProductDDT" data-provider="jsonDataProvider" finished-at="2025-10-29T11:06:30 IST" duration-ms="598" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{id=6, title=Gaming Keyboard, price=2499, category=Electronics, description=Mechanical gaming keyboard with RGB backlight and programmable keys., image=https://example.com/images/keyboard.jpg}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testProductDDT -->
+        <test-method signature="testProductDDT(java.util.Map)[pri:0, instance:Tests.ProductDataDrivenTest@18ece7f4]" started-at="2025-10-29T11:06:30 IST" name="testProductDDT" data-provider="jsonDataProvider" finished-at="2025-10-29T11:06:30 IST" duration-ms="506" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{title=Coffee Mug, price=349, category=Home & Kitchen, description=Ceramic coffee mug with heat-resistant handle., image=https://example.com/images/mug.jpg}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testProductDDT -->
+        <test-method signature="testProductDDT(java.util.Map)[pri:0, instance:Tests.ProductDataDrivenTest@18ece7f4]" started-at="2025-10-29T11:06:30 IST" name="testProductDDT" data-provider="jsonDataProvider" finished-at="2025-10-29T11:06:31 IST" duration-ms="715" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{title=Bluetooth Speaker, price=1599, category=Electronics, description=Portable Bluetooth speaker with deep bass and 10-hour battery life., image=https://example.com/images/speaker.jpg}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testProductDDT -->
+        <test-method signature="testProductDDT(java.util.Map)[pri:0, instance:Tests.ProductDataDrivenTest@18ece7f4]" started-at="2025-10-29T11:06:31 IST" name="testProductDDT" data-provider="jsonDataProvider" finished-at="2025-10-29T11:06:32 IST" duration-ms="704" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{title=Office Chair, price=5999, category=Furniture, description=Ergonomic office chair with adjustable height and lumbar support., image=https://example.com/images/chair.jpg}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testProductDDT -->
+        <test-method signature="testProductDDT(java.util.Map)[pri:0, instance:Tests.ProductDataDrivenTest@18ece7f4]" started-at="2025-10-29T11:06:32 IST" name="testProductDDT" data-provider="jsonDataProvider" finished-at="2025-10-29T11:06:32 IST" duration-ms="613" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{title=Water Bottle, price=499, category=Sports, description=Stainless steel water bottle with insulation for hot and cold drinks., image=https://example.com/images/bottle.jpg}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testProductDDT -->
+      </class> <!-- Tests.ProductDataDrivenTest -->
+      <class name="Tests.UsersTests">
+        <test-method is-config="true" signature="setup()[pri:0, instance:Tests.UsersTests@1f760b47]" started-at="2025-10-29T11:06:24 IST" name="setup" finished-at="2025-10-29T11:06:24 IST" duration-ms="7" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="getLimitUser()[pri:0, instance:Tests.UsersTests@1f760b47]" started-at="2025-10-29T11:06:24 IST" name="getLimitUser" finished-at="2025-10-29T11:06:25 IST" duration-ms="598" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getLimitUser -->
+        <test-method signature="getSortedUser()[pri:0, instance:Tests.UsersTests@1f760b47]" started-at="2025-10-29T11:06:25 IST" name="getSortedUser" finished-at="2025-10-29T11:06:26 IST" duration-ms="1248" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getSortedUser -->
+      </class> <!-- Tests.UsersTests -->
+      <class name="Tests.ProductTests">
+        <test-method is-config="true" signature="setup()[pri:0, instance:Tests.ProductTests@4bff7da0]" started-at="2025-10-29T11:06:15 IST" name="setup" finished-at="2025-10-29T11:06:16 IST" duration-ms="471" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="addProduct()[pri:0, instance:Tests.ProductTests@4bff7da0]" started-at="2025-10-29T11:06:16 IST" name="addProduct" finished-at="2025-10-29T11:06:19 IST" duration-ms="2759" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addProduct -->
+        <test-method signature="getAllCategory()[pri:0, instance:Tests.ProductTests@4bff7da0]" started-at="2025-10-29T11:06:19 IST" name="getAllCategory" finished-at="2025-10-29T11:06:19 IST" duration-ms="457" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getAllCategory -->
+        <test-method signature="getAllProducts()[pri:0, instance:Tests.ProductTests@4bff7da0]" started-at="2025-10-29T11:06:19 IST" name="getAllProducts" finished-at="2025-10-29T11:06:22 IST" duration-ms="2690" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getAllProducts -->
+        <test-method signature="getAscendingProduct()[pri:0, instance:Tests.ProductTests@4bff7da0]" started-at="2025-10-29T11:06:22 IST" name="getAscendingProduct" finished-at="2025-10-29T11:06:23 IST" duration-ms="653" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getAscendingProduct -->
+        <test-method signature="getLimitedProduct()[pri:0, instance:Tests.ProductTests@4bff7da0]" started-at="2025-10-29T11:06:23 IST" name="getLimitedProduct" finished-at="2025-10-29T11:06:23 IST" duration-ms="638" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getLimitedProduct -->
+        <test-method signature="getSpecificCategory()[pri:0, instance:Tests.ProductTests@4bff7da0]" started-at="2025-10-29T11:06:23 IST" name="getSpecificCategory" finished-at="2025-10-29T11:06:24 IST" duration-ms="485" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getSpecificCategory -->
+        <test-method signature="getSpecificProduct()[pri:0, instance:Tests.ProductTests@4bff7da0]" started-at="2025-10-29T11:06:24 IST" name="getSpecificProduct" finished-at="2025-10-29T11:06:24 IST" duration-ms="488" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getSpecificProduct -->
+      </class> <!-- Tests.ProductTests -->
+    </test> <!-- API Tests -->
+  </suite> <!-- API Suite -->
+</testng-results>

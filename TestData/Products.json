@@ -1,0 +1,74 @@
+[
+  {
+    "title": "Wireless Headphones",
+    "price": 1999,
+    "category": "Electronics",
+    "description": "High-quality wireless headphones with noise cancellation.",
+    "image": "https://example.com/images/headphones.jpg"
+  },
+  {
+    "title": "Running Shoes",
+    "price": 2999,
+    "category": "Footwear",
+    "description": "Lightweight running shoes with breathable mesh and comfort cushioning.",
+    "image": "https://example.com/images/shoes.jpg"
+  },
+  {
+    "title": "Smart Watch",
+    "price": 4999,
+    "category": "Electronics",
+    "description": "Smartwatch with heart rate monitor, GPS, and waterproof design.",
+    "image": "https://example.com/images/smartwatch.jpg"
+  },
+  {
+    "title": "Backpack",
+    "price": 1499,
+    "category": "Accessories",
+    "description": "Durable backpack with multiple compartments for daily use.",
+    "image": "https://example.com/images/backpack.jpg"
+  },
+  {
+    "id": 5,
+    "title": "Sunglasses",
+    "price": 799,
+    "category": "Fashion",
+    "description": "Stylish UV-protected sunglasses for outdoor activities.",
+    "image": "https://example.com/images/sunglasses.jpg"
+  },
+  {
+    "id": 6,
+    "title": "Gaming Keyboard",
+    "price": 2499,
+    "category": "Electronics",
+    "description": "Mechanical gaming keyboard with RGB backlight and programmable keys.",
+    "image": "https://example.com/images/keyboard.jpg"
+  },
+  {
+    "title": "Coffee Mug",
+    "price": 349,
+    "category": "Home & Kitchen",
+    "description": "Ceramic coffee mug with heat-resistant handle.",
+    "image": "https://example.com/images/mug.jpg"
+  },
+  {
+    "title": "Bluetooth Speaker",
+    "price": 1599,
+    "category": "Electronics",
+    "description": "Portable Bluetooth speaker with deep bass and 10-hour battery life.",
+    "image": "https://example.com/images/speaker.jpg"
+  },
+  {
+    "title": "Office Chair",
+    "price": 5999,
+    "category": "Furniture",
+    "description": "Ergonomic office chair with adjustable height and lumbar support.",
+    "image": "https://example.com/images/chair.jpg"
+  },
+  {
+    "title": "Water Bottle",
+    "price": 499,
+    "category": "Sports",
+    "description": "Stainless steel water bottle with insulation for hot and cold drinks.",
+    "image": "https://example.com/images/bottle.jpg"
+  }
+]
